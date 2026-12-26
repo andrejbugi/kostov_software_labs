@@ -40,6 +40,6 @@ Known public URLs are configured for Signal Plus, Wedding Planner, Kadevecer, Ka
 
 ## Publish
 
-Upload the contents of this folder to any static web host, such as an S3/CloudFront setup or GitHub Pages. No API keys or environment variables are required. Google Fonts provides DM Sans and Space Grotesk; the site uses system sans-serif fallbacks if the fonts are unavailable. There are no analytics or tracking scripts.
+Upload the contents of this folder to any static web host, such as an S3/CloudFront setup or GitHub Pages. No API keys or environment variables are required. Google Fonts provides Figtree; the site uses system sans-serif fallbacks if the fonts are unavailable. There are no analytics or tracking scripts.
 
 Once the final website domain is chosen, add its canonical URL and absolute social sharing image URL to `index.html`. No deployment domain has been assumed.
